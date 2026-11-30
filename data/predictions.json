@@ -1,25 +1,44 @@
 {
     "meta": {
-        "timestamp_ist": "2026-11-27 19:23 IST"
+        "timestamp_ist": "2026-11-30 14:29 IST"
     },
     "signals": [
         {
+            "ticker": "ITC",
+            "spot": 310.7,
+            "direction": "BULLISH",
+            "contract": "310 CE",
+            "confidence": 59.1,
+            "option_entry": 2.2,
+            "option_target": 2.4,
+            "option_stop": 1.9,
+            "lot_size": 1600,
+            "execution_plan": {
+                "required_lots": 7,
+                "required_qty": 11200,
+                "capital_required": 24386.02,
+                "gross_profit": 2438.6,
+                "total_taxes_fees": 109.4,
+                "net_profit": 2329.21
+            }
+        },
+        {
             "ticker": "TCS",
-            "spot": 2580.3,
+            "spot": 2607.9,
             "direction": "BEARISH",
             "contract": "2600 PE",
-            "confidence": 54.1,
-            "option_entry": 30.8,
-            "option_target": 33.9,
-            "option_stop": 26.2,
+            "confidence": 54.2,
+            "option_entry": 18.3,
+            "option_target": 20.1,
+            "option_stop": 15.5,
             "lot_size": 175,
             "execution_plan": {
-                "required_lots": 4,
-                "required_qty": 700,
-                "capital_required": 21567.02,
-                "gross_profit": 2156.7,
-                "total_taxes_fees": 102.21,
-                "net_profit": 2054.5
+                "required_lots": 7,
+                "required_qty": 1225,
+                "capital_required": 22407.24,
+                "gross_profit": 2240.72,
+                "total_taxes_fees": 104.35,
+                "net_profit": 2136.37
             }
         }
     ]
