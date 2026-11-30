@@ -1,6 +1,6 @@
 {
     "meta": {
-        "timestamp_ist": "2026-11-30 14:43 IST"
+        "timestamp_ist": "2026-11-30 23:11 IST"
     },
     "signals": [
         {
@@ -8,7 +8,7 @@
             "spot": 310.7,
             "direction": "BULLISH",
             "contract": "310 CE",
-            "confidence": 60.0,
+            "confidence": 59.1,
             "option_entry": 2.2,
             "option_target": 2.4,
             "option_stop": 1.9,
@@ -27,7 +27,7 @@
             "spot": 2607.9,
             "direction": "BEARISH",
             "contract": "2600 PE",
-            "confidence": 54.0,
+            "confidence": 54.2,
             "option_entry": 18.3,
             "option_target": 20.1,
             "option_stop": 15.5,
