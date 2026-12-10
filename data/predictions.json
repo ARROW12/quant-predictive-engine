@@ -1,6 +1,6 @@
 {
     "meta": {
-        "timestamp_ist": "2026-12-09 17:30 IST"
+        "timestamp_ist": "2026-12-10 00:40 IST"
     },
     "signals": [
         {
@@ -8,7 +8,7 @@
             "spot": 2708.0,
             "direction": "BEARISH",
             "contract": "2700 PE",
-            "confidence": 58.7,
+            "confidence": 58.1,
             "option_entry": 15.3,
             "option_target": 16.8,
             "option_stop": 13.0,
@@ -23,30 +23,11 @@
             }
         },
         {
-            "ticker": "INFY",
-            "spot": 1253.2,
-            "direction": "BEARISH",
-            "contract": "1250 PE",
-            "confidence": 55.5,
-            "option_entry": 7.6,
-            "option_target": 8.4,
-            "option_stop": 6.5,
-            "lot_size": 400,
-            "execution_plan": {
-                "required_lots": 7,
-                "required_qty": 2800,
-                "capital_required": 21324.39,
-                "gross_profit": 2132.44,
-                "total_taxes_fees": 101.59,
-                "net_profit": 2030.85
-            }
-        },
-        {
             "ticker": "ITC",
             "spot": 301.8,
             "direction": "BEARISH",
             "contract": "300 PE",
-            "confidence": 55.1,
+            "confidence": 57.1,
             "option_entry": 2.0,
             "option_target": 2.2,
             "option_stop": 1.7,
@@ -58,6 +39,25 @@
                 "gross_profit": 2240.0,
                 "total_taxes_fees": 104.33,
                 "net_profit": 2135.67
+            }
+        },
+        {
+            "ticker": "INFY",
+            "spot": 1253.2,
+            "direction": "BEARISH",
+            "contract": "1250 PE",
+            "confidence": 56.3,
+            "option_entry": 7.6,
+            "option_target": 8.4,
+            "option_stop": 6.5,
+            "lot_size": 400,
+            "execution_plan": {
+                "required_lots": 7,
+                "required_qty": 2800,
+                "capital_required": 21324.39,
+                "gross_profit": 2132.44,
+                "total_taxes_fees": 101.59,
+                "net_profit": 2030.85
             }
         }
     ]
