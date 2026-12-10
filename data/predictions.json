@@ -1,6 +1,6 @@
 {
     "meta": {
-        "timestamp_ist": "2026-12-10 18:57 IST"
+        "timestamp_ist": "2026-12-10 19:03 IST"
     },
     "signals": [
         {
@@ -8,7 +8,7 @@
             "spot": 300.9,
             "direction": "BEARISH",
             "contract": "300 PE",
-            "confidence": 61.5,
+            "confidence": 60.1,
             "option_entry": 2.0,
             "option_target": 2.2,
             "option_stop": 1.7,
@@ -27,7 +27,7 @@
             "spot": 1278.8,
             "direction": "BEARISH",
             "contract": "1300 PE",
-            "confidence": 56.2,
+            "confidence": 55.8,
             "option_entry": 21.8,
             "option_target": 24.0,
             "option_stop": 18.5,
@@ -46,7 +46,7 @@
             "spot": 1131.1,
             "direction": "BULLISH",
             "contract": "1150 CE",
-            "confidence": 55.2,
+            "confidence": 55.7,
             "option_entry": 2.0,
             "option_target": 2.2,
             "option_stop": 1.7,
@@ -58,6 +58,25 @@
                 "gross_profit": 2400.0,
                 "total_taxes_fees": 108.41,
                 "net_profit": 2291.59
+            }
+        },
+        {
+            "ticker": "HDFCBANK",
+            "spot": 859.9,
+            "direction": "BEARISH",
+            "contract": "860 PE",
+            "confidence": 54.4,
+            "option_entry": 3.4,
+            "option_target": 3.7,
+            "option_stop": 2.9,
+            "lot_size": 550,
+            "execution_plan": {
+                "required_lots": 12,
+                "required_qty": 6600,
+                "capital_required": 22134.48,
+                "gross_profit": 2213.45,
+                "total_taxes_fees": 103.65,
+                "net_profit": 2109.79
             }
         }
     ]
