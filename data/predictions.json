@@ -1,33 +1,14 @@
 {
     "meta": {
-        "timestamp_ist": "2026-12-10 00:40 IST"
+        "timestamp_ist": "2026-12-10 18:57 IST"
     },
     "signals": [
         {
-            "ticker": "TCS",
-            "spot": 2708.0,
-            "direction": "BEARISH",
-            "contract": "2700 PE",
-            "confidence": 58.1,
-            "option_entry": 15.3,
-            "option_target": 16.8,
-            "option_stop": 13.0,
-            "lot_size": 175,
-            "execution_plan": {
-                "required_lots": 8,
-                "required_qty": 1400,
-                "capital_required": 21437.78,
-                "gross_profit": 2143.78,
-                "total_taxes_fees": 101.88,
-                "net_profit": 2041.9
-            }
-        },
-        {
             "ticker": "ITC",
-            "spot": 301.8,
+            "spot": 300.9,
             "direction": "BEARISH",
             "contract": "300 PE",
-            "confidence": 57.1,
+            "confidence": 61.5,
             "option_entry": 2.0,
             "option_target": 2.2,
             "option_stop": 1.7,
@@ -42,22 +23,41 @@
             }
         },
         {
-            "ticker": "INFY",
-            "spot": 1253.2,
+            "ticker": "RELIANCE",
+            "spot": 1278.8,
             "direction": "BEARISH",
-            "contract": "1250 PE",
-            "confidence": 56.3,
-            "option_entry": 7.6,
-            "option_target": 8.4,
-            "option_stop": 6.5,
-            "lot_size": 400,
+            "contract": "1300 PE",
+            "confidence": 56.2,
+            "option_entry": 21.8,
+            "option_target": 24.0,
+            "option_stop": 18.5,
+            "lot_size": 250,
             "execution_plan": {
-                "required_lots": 7,
-                "required_qty": 2800,
-                "capital_required": 21324.39,
-                "gross_profit": 2132.44,
-                "total_taxes_fees": 101.59,
-                "net_profit": 2030.85
+                "required_lots": 4,
+                "required_qty": 1000,
+                "capital_required": 21792.94,
+                "gross_profit": 2179.29,
+                "total_taxes_fees": 102.78,
+                "net_profit": 2076.51
+            }
+        },
+        {
+            "ticker": "SBIN",
+            "spot": 1131.1,
+            "direction": "BULLISH",
+            "contract": "1150 CE",
+            "confidence": 55.2,
+            "option_entry": 2.0,
+            "option_target": 2.2,
+            "option_stop": 1.7,
+            "lot_size": 1500,
+            "execution_plan": {
+                "required_lots": 8,
+                "required_qty": 12000,
+                "capital_required": 24000.0,
+                "gross_profit": 2400.0,
+                "total_taxes_fees": 108.41,
+                "net_profit": 2291.59
             }
         }
     ]
