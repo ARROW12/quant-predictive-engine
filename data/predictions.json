@@ -1,6 +1,6 @@
 {
     "meta": {
-        "timestamp_ist": "2026-12-11 20:08 IST"
+        "timestamp_ist": "2026-12-11 20:18 IST"
     },
     "signals": [
         {
@@ -8,7 +8,7 @@
             "spot": 870.7,
             "direction": "BULLISH",
             "contract": "870 CE",
-            "confidence": 59.7,
+            "confidence": 59.1,
             "option_entry": 5.0,
             "option_target": 5.5,
             "option_stop": 4.3,
@@ -23,30 +23,11 @@
             }
         },
         {
-            "ticker": "ICICIBANK",
-            "spot": 1671.9,
-            "direction": "BULLISH",
-            "contract": "1650 CE",
-            "confidence": 57.0,
-            "option_entry": 23.7,
-            "option_target": 26.1,
-            "option_stop": 20.1,
-            "lot_size": 700,
-            "execution_plan": {
-                "required_lots": 2,
-                "required_qty": 1400,
-                "capital_required": 33157.56,
-                "gross_profit": 3315.76,
-                "total_taxes_fees": 131.77,
-                "net_profit": 3183.99
-            }
-        },
-        {
             "ticker": "SBIN",
             "spot": 1136.8,
             "direction": "BEARISH",
             "contract": "1150 PE",
-            "confidence": 54.2,
+            "confidence": 55.2,
             "option_entry": 14.4,
             "option_target": 15.8,
             "option_stop": 12.2,
@@ -58,6 +39,25 @@
                 "gross_profit": 2159.14,
                 "total_taxes_fees": 102.27,
                 "net_profit": 2056.87
+            }
+        },
+        {
+            "ticker": "ICICIBANK",
+            "spot": 1671.9,
+            "direction": "BULLISH",
+            "contract": "1650 CE",
+            "confidence": 54.1,
+            "option_entry": 23.7,
+            "option_target": 26.1,
+            "option_stop": 20.1,
+            "lot_size": 700,
+            "execution_plan": {
+                "required_lots": 2,
+                "required_qty": 1400,
+                "capital_required": 33157.56,
+                "gross_profit": 3315.76,
+                "total_taxes_fees": 131.77,
+                "net_profit": 3183.99
             }
         }
     ]
