@@ -1,63 +1,25 @@
 {
     "meta": {
-        "timestamp_ist": "2026-12-12 03:04 IST"
+        "timestamp_ist": "2026-12-14 20:02 IST"
     },
     "signals": [
         {
-            "ticker": "HDFCBANK",
-            "spot": 870.7,
-            "direction": "BULLISH",
-            "contract": "870 CE",
-            "confidence": 59.7,
-            "option_entry": 5.0,
-            "option_target": 5.5,
-            "option_stop": 4.3,
-            "lot_size": 550,
-            "execution_plan": {
-                "required_lots": 8,
-                "required_qty": 4400,
-                "capital_required": 22019.22,
-                "gross_profit": 2201.92,
-                "total_taxes_fees": 103.36,
-                "net_profit": 2098.56
-            }
-        },
-        {
-            "ticker": "ICICIBANK",
-            "spot": 1671.9,
-            "direction": "BULLISH",
-            "contract": "1650 CE",
-            "confidence": 57.0,
-            "option_entry": 23.7,
-            "option_target": 26.1,
-            "option_stop": 20.1,
-            "lot_size": 700,
-            "execution_plan": {
-                "required_lots": 2,
-                "required_qty": 1400,
-                "capital_required": 33157.56,
-                "gross_profit": 3315.76,
-                "total_taxes_fees": 131.77,
-                "net_profit": 3183.99
-            }
-        },
-        {
-            "ticker": "SBIN",
-            "spot": 1136.8,
+            "ticker": "INFY",
+            "spot": 1184.7,
             "direction": "BEARISH",
-            "contract": "1150 PE",
-            "confidence": 54.2,
-            "option_entry": 14.4,
-            "option_target": 15.8,
-            "option_stop": 12.2,
-            "lot_size": 1500,
+            "contract": "1200 PE",
+            "confidence": 54.4,
+            "option_entry": 17.5,
+            "option_target": 19.2,
+            "option_stop": 14.8,
+            "lot_size": 400,
             "execution_plan": {
-                "required_lots": 1,
-                "required_qty": 1500,
-                "capital_required": 21591.38,
-                "gross_profit": 2159.14,
-                "total_taxes_fees": 102.27,
-                "net_profit": 2056.87
+                "required_lots": 4,
+                "required_qty": 1600,
+                "capital_required": 27944.31,
+                "gross_profit": 2794.43,
+                "total_taxes_fees": 118.47,
+                "net_profit": 2675.96
             }
         }
     ]
