@@ -1,44 +1,101 @@
 {
     "meta": {
-        "timestamp_ist": "2026-12-15 07:25 IST"
+        "timestamp_ist": "2026-12-15 23:51 IST"
     },
     "signals": [
         {
-            "ticker": "TCS",
-            "spot": 2662.9,
-            "direction": "BEARISH",
-            "contract": "2700 PE",
-            "confidence": 57.3,
-            "option_entry": 43.1,
-            "option_target": 47.4,
-            "option_stop": 36.6,
-            "lot_size": 175,
+            "ticker": "ICICIBANK",
+            "spot": 1669.8,
+            "direction": "BULLISH",
+            "contract": "1650 CE",
+            "confidence": 60.4,
+            "option_entry": 22.6,
+            "option_target": 24.9,
+            "option_stop": 19.3,
+            "lot_size": 700,
             "execution_plan": {
-                "required_lots": 3,
-                "required_qty": 525,
-                "capital_required": 22604.81,
-                "gross_profit": 2260.48,
-                "total_taxes_fees": 104.85,
-                "net_profit": 2155.63
+                "required_lots": 2,
+                "required_qty": 1400,
+                "capital_required": 31707.05,
+                "gross_profit": 3170.7,
+                "total_taxes_fees": 128.07,
+                "net_profit": 3042.64
             }
         },
         {
             "ticker": "HDFCBANK",
-            "spot": 880.3,
+            "spot": 877.3,
             "direction": "BULLISH",
             "contract": "880 CE",
-            "confidence": 54.9,
-            "option_entry": 6.3,
-            "option_target": 7.0,
-            "option_stop": 5.4,
+            "confidence": 55.6,
+            "option_entry": 3.6,
+            "option_target": 3.9,
+            "option_stop": 3.0,
             "lot_size": 550,
             "execution_plan": {
-                "required_lots": 7,
-                "required_qty": 3850,
-                "capital_required": 24445.38,
-                "gross_profit": 2444.54,
-                "total_taxes_fees": 109.55,
-                "net_profit": 2334.99
+                "required_lots": 11,
+                "required_qty": 6050,
+                "capital_required": 21489.04,
+                "gross_profit": 2148.9,
+                "total_taxes_fees": 102.01,
+                "net_profit": 2046.9
+            }
+        },
+        {
+            "ticker": "INFY",
+            "spot": 1168.0,
+            "direction": "BEARISH",
+            "contract": "1150 PE",
+            "confidence": 54.8,
+            "option_entry": 2.0,
+            "option_target": 2.2,
+            "option_stop": 1.7,
+            "lot_size": 400,
+            "execution_plan": {
+                "required_lots": 27,
+                "required_qty": 10800,
+                "capital_required": 21600.0,
+                "gross_profit": 2160.0,
+                "total_taxes_fees": 102.29,
+                "net_profit": 2057.71
+            }
+        },
+        {
+            "ticker": "SBIN",
+            "spot": 1119.0,
+            "direction": "BEARISH",
+            "contract": "1100 PE",
+            "confidence": 54.0,
+            "option_entry": 2.0,
+            "option_target": 2.2,
+            "option_stop": 1.7,
+            "lot_size": 1500,
+            "execution_plan": {
+                "required_lots": 8,
+                "required_qty": 12000,
+                "capital_required": 24000.0,
+                "gross_profit": 2400.0,
+                "total_taxes_fees": 108.41,
+                "net_profit": 2291.59
+            }
+        },
+        {
+            "ticker": "ITC",
+            "spot": 297.6,
+            "direction": "BEARISH",
+            "contract": "300 PE",
+            "confidence": 54.0,
+            "option_entry": 2.9,
+            "option_target": 3.2,
+            "option_stop": 2.5,
+            "lot_size": 1600,
+            "execution_plan": {
+                "required_lots": 5,
+                "required_qty": 8000,
+                "capital_required": 23385.63,
+                "gross_profit": 2338.56,
+                "total_taxes_fees": 106.85,
+                "net_profit": 2231.72
             }
         }
     ]
