@@ -1,25 +1,44 @@
 {
     "meta": {
-        "timestamp_ist": "2026-12-14 20:13 IST"
+        "timestamp_ist": "2026-12-15 07:25 IST"
     },
     "signals": [
         {
-            "ticker": "ICICIBANK",
-            "spot": 1674.6,
-            "direction": "BULLISH",
-            "contract": "1650 CE",
-            "confidence": 54.5,
-            "option_entry": 26.3,
-            "option_target": 28.9,
-            "option_stop": 22.3,
-            "lot_size": 700,
+            "ticker": "TCS",
+            "spot": 2662.9,
+            "direction": "BEARISH",
+            "contract": "2700 PE",
+            "confidence": 57.3,
+            "option_entry": 43.1,
+            "option_target": 47.4,
+            "option_stop": 36.6,
+            "lot_size": 175,
             "execution_plan": {
-                "required_lots": 2,
-                "required_qty": 1400,
-                "capital_required": 36766.26,
-                "gross_profit": 3676.63,
-                "total_taxes_fees": 140.97,
-                "net_profit": 3535.65
+                "required_lots": 3,
+                "required_qty": 525,
+                "capital_required": 22604.81,
+                "gross_profit": 2260.48,
+                "total_taxes_fees": 104.85,
+                "net_profit": 2155.63
+            }
+        },
+        {
+            "ticker": "HDFCBANK",
+            "spot": 880.3,
+            "direction": "BULLISH",
+            "contract": "880 CE",
+            "confidence": 54.9,
+            "option_entry": 6.3,
+            "option_target": 7.0,
+            "option_stop": 5.4,
+            "lot_size": 550,
+            "execution_plan": {
+                "required_lots": 7,
+                "required_qty": 3850,
+                "capital_required": 24445.38,
+                "gross_profit": 2444.54,
+                "total_taxes_fees": 109.55,
+                "net_profit": 2334.99
             }
         }
     ]
