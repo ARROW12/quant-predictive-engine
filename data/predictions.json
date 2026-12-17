@@ -1,25 +1,25 @@
 {
     "meta": {
-        "timestamp_ist": "2026-12-16 19:49 IST"
+        "timestamp_ist": "2026-12-17 10:35 IST"
     },
     "signals": [
         {
             "ticker": "HDFCBANK",
-            "spot": 877.25,
+            "spot": 875.95,
             "direction": "BULLISH",
             "contract": "880 CE",
-            "confidence": 54.1,
-            "option_entry": 3.1,
-            "option_target": 3.5,
-            "option_stop": 2.7,
+            "confidence": 56.6,
+            "option_entry": 3.3,
+            "option_target": 3.6,
+            "option_stop": 2.8,
             "lot_size": 550,
             "execution_plan": {
-                "required_lots": 13,
-                "required_qty": 7150,
-                "capital_required": 22507.89,
-                "gross_profit": 2250.79,
-                "total_taxes_fees": 104.61,
-                "net_profit": 2146.18
+                "required_lots": 12,
+                "required_qty": 6600,
+                "capital_required": 21868.57,
+                "gross_profit": 2186.86,
+                "total_taxes_fees": 102.98,
+                "net_profit": 2083.88
             }
         }
     ]
