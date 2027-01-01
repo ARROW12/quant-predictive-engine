@@ -1,6 +1,6 @@
 {
     "meta": {
-        "timestamp_ist": "2027-01-01 11:59 IST"
+        "timestamp_ist": "2027-01-01 17:58 IST"
     },
     "signals": [
         {
@@ -8,7 +8,7 @@
             "spot": 297.9,
             "direction": "BEARISH",
             "contract": "300 PE",
-            "confidence": 66.0,
+            "confidence": 65.2,
             "option_entry": 2.7,
             "option_target": 2.9,
             "option_stop": 2.3,
@@ -27,7 +27,7 @@
             "spot": 843.45,
             "direction": "BEARISH",
             "contract": "840 PE",
-            "confidence": 63.5,
+            "confidence": 64.1,
             "option_entry": 2.3,
             "option_target": 2.5,
             "option_stop": 1.9,
@@ -46,7 +46,7 @@
             "spot": 1630.5,
             "direction": "BEARISH",
             "contract": "1650 PE",
-            "confidence": 61.4,
+            "confidence": 60.7,
             "option_entry": 20.8,
             "option_target": 22.9,
             "option_stop": 17.7,
@@ -65,7 +65,7 @@
             "spot": 1076.0,
             "direction": "BEARISH",
             "contract": "1100 PE",
-            "confidence": 57.5,
+            "confidence": 57.0,
             "option_entry": 23.6,
             "option_target": 26.0,
             "option_stop": 20.1,
@@ -84,7 +84,7 @@
             "spot": 1226.4,
             "direction": "BULLISH",
             "contract": "1250 CE",
-            "confidence": 55.2,
+            "confidence": 56.3,
             "option_entry": 2.0,
             "option_target": 2.2,
             "option_stop": 1.7,
@@ -103,7 +103,7 @@
             "spot": 1070.0,
             "direction": "BEARISH",
             "contract": "1050 PE",
-            "confidence": 54.4,
+            "confidence": 54.9,
             "option_entry": 2.0,
             "option_target": 2.2,
             "option_stop": 1.7,
