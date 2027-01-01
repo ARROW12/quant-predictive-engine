@@ -1,6 +1,121 @@
 {
     "meta": {
-        "timestamp_ist": "2026-12-31 17:45 IST"
+        "timestamp_ist": "2027-01-01 11:52 IST"
     },
-    "signals": []
+    "signals": [
+        {
+            "ticker": "ITC",
+            "spot": 297.9,
+            "direction": "BEARISH",
+            "contract": "300 PE",
+            "confidence": 66.0,
+            "option_entry": 2.7,
+            "option_target": 2.9,
+            "option_stop": 2.3,
+            "lot_size": 1600,
+            "execution_plan": {
+                "required_lots": 5,
+                "required_qty": 8000,
+                "capital_required": 21227.77,
+                "gross_profit": 2122.78,
+                "total_taxes_fees": 101.34,
+                "net_profit": 2021.44
+            }
+        },
+        {
+            "ticker": "HDFCBANK",
+            "spot": 843.45,
+            "direction": "BEARISH",
+            "contract": "840 PE",
+            "confidence": 63.5,
+            "option_entry": 2.3,
+            "option_target": 2.5,
+            "option_stop": 1.9,
+            "lot_size": 550,
+            "execution_plan": {
+                "required_lots": 17,
+                "required_qty": 9350,
+                "capital_required": 21447.34,
+                "gross_profit": 2144.73,
+                "total_taxes_fees": 101.9,
+                "net_profit": 2042.83
+            }
+        },
+        {
+            "ticker": "ICICIBANK",
+            "spot": 1630.5,
+            "direction": "BEARISH",
+            "contract": "1650 PE",
+            "confidence": 61.4,
+            "option_entry": 20.8,
+            "option_target": 22.9,
+            "option_stop": 17.7,
+            "lot_size": 700,
+            "execution_plan": {
+                "required_lots": 2,
+                "required_qty": 1400,
+                "capital_required": 29083.25,
+                "gross_profit": 2908.32,
+                "total_taxes_fees": 121.38,
+                "net_profit": 2786.95
+            }
+        },
+        {
+            "ticker": "INFY",
+            "spot": 1076.0,
+            "direction": "BEARISH",
+            "contract": "1100 PE",
+            "confidence": 57.5,
+            "option_entry": 23.6,
+            "option_target": 26.0,
+            "option_stop": 20.1,
+            "lot_size": 400,
+            "execution_plan": {
+                "required_lots": 3,
+                "required_qty": 1200,
+                "capital_required": 28311.68,
+                "gross_profit": 2831.17,
+                "total_taxes_fees": 119.41,
+                "net_profit": 2711.76
+            }
+        },
+        {
+            "ticker": "RELIANCE",
+            "spot": 1226.4,
+            "direction": "BULLISH",
+            "contract": "1250 CE",
+            "confidence": 55.2,
+            "option_entry": 2.0,
+            "option_target": 2.2,
+            "option_stop": 1.7,
+            "lot_size": 250,
+            "execution_plan": {
+                "required_lots": 43,
+                "required_qty": 10750,
+                "capital_required": 21500.0,
+                "gross_profit": 2150.0,
+                "total_taxes_fees": 102.04,
+                "net_profit": 2047.96
+            }
+        },
+        {
+            "ticker": "SBIN",
+            "spot": 1070.0,
+            "direction": "BEARISH",
+            "contract": "1050 PE",
+            "confidence": 54.4,
+            "option_entry": 2.0,
+            "option_target": 2.2,
+            "option_stop": 1.7,
+            "lot_size": 1500,
+            "execution_plan": {
+                "required_lots": 8,
+                "required_qty": 12000,
+                "capital_required": 24000.0,
+                "gross_profit": 2400.0,
+                "total_taxes_fees": 108.41,
+                "net_profit": 2291.59
+            }
+        }
+    ]
 }
